@@ -1,6 +1,7 @@
 #Local files
 main.py
 *.xlsx
+*.xls
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
